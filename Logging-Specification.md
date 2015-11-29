@@ -2,7 +2,7 @@
 * Log location: {COMPANY_NAME} Logs/Daily
 * Title format: Daily Log [Date - Day of Week]
 * Tags should be used to denote important/new items
-* Misc tasks
+* Misc tasks, for example...
   * update expense report sheet every Friday
   * complete time tracking (Harvest)
   * create next weekly log
