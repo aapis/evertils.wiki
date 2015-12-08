@@ -1,5 +1,12 @@
 Next major version (0.3.0) will include more business-oriented functionality.
 
+## Major features
+
 * support for multiple Evernote accounts
 * simplified client and server configurations
 * custom template files (loaded from a directory of your choosing)
+
+## Minor features
+
+* Add to tomorrow's note
+  * A content block the script can use as default content when creating the next daily log.
