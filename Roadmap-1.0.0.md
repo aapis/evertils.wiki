@@ -3,11 +3,11 @@ _This is a WIP_
 ## Major Features
 Evertils will be split into 3 gems
 
-- evertils-common
+- evertils-common - https://github.com/aapis/evertils-common
 - evertils-client
 - evertils-server
 
-Common will be the glue library that connects to Evernote, C & S will require it and use it .  Client and Server will perform similar functions (generate notes, etc) but will be configured in different ways.  The current Evertils project will become evertils-client, with evertils-server being a fork starting at v0.3.0 and evertils-common being an entirely new project that can be implemented whenever.
+Common will be the glue library that connects to Evernote, C & S will require it and use it .  Client and Server will perform similar functions (generate notes, etc) but will be configured in different ways.  The current Evertils project will become evertils-client, with evertils-server being a fork starting at v0.3.0 and evertils-common is an entirely new project.
 
 Client
 
