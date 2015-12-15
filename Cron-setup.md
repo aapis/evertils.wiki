@@ -1,6 +1,11 @@
 [This](http://wiki.dreamhost.com/Crontab) is a pretty solid tutorial for installing RVM.  Useful for shared server environments where you can't update ruby (if you need to).
 
 ```shell
+# Installation
+/path/to/.rvm/gems/ruby-2.2.1/wrappers/gem install evertils
+```
+
+```shell
 # Sample crontab (paths obfuscated, but you get the idea)
 LANG=en_CA.UTF-8
 
