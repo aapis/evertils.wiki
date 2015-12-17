@@ -26,7 +26,7 @@
 * meeting - participated in a meeting of some kind
 
 ## Log Templates
-See [this directory](lib/configs/templates).
+See [this directory](https://github.com/aapis/evertils/tree/master/lib/configs/templates).
 
 ## tl;dr
 
