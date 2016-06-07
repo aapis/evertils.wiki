@@ -4,7 +4,6 @@ Next major version (0.4.0) will include more business-oriented functionality.
 
 * _support for multiple Evernote accounts_
 * _simplified client and server configurations_
-* _custom template files (loaded from a directory of your choosing)_
 * _Gem-as-library, Evertils escapes the surly bonds of the CLI so you can call it's methods in your projects_
 
 ## Minor features
