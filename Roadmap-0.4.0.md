@@ -1,4 +1,4 @@
-Next major version (0.3.0) will include more business-oriented functionality.
+Next major version (0.4.0) will include more business-oriented functionality.
 
 ## Major features
 
