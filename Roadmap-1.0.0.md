@@ -25,5 +25,4 @@ Server
 Common
 
 - The Evernote API wrapper library, this should be split out from the Evertils project and moved to it's own repo/gem so it can be updated independently
-- Should be refactored, it's kind of a mess right now
 - Library option only (no CLI binary) for easy inclusion in other projects
