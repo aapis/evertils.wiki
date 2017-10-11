@@ -22,7 +22,7 @@ Server
 - Binary option only
 - Includes test suite
 
-[Common](@aapis/evertils-common)
+[Common](https://github.com/aapis/evertils-common)
 
 - The Evernote API wrapper library, this should be split out from the Evertils project and moved to it's own repo/gem so it can be updated independently
 - Library option only (no CLI binary) for easy inclusion in other projects
