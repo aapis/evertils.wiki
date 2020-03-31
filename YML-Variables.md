@@ -11,4 +11,5 @@ The following variables can be used in any of your YML field definitions.  Their
 '%WEEK%': Date.today.cweek,
 '%WEEK_START%': Date.commercial(Date.today.year, Date.today.cweek, 1),
 '%WEEK_END%': Date.commercial(Date.today.year, Date.today.cweek, 5)
+'%EVERTILS_CONF_TYPE_PATH': '~/.evertils/templates/type`
 ```
