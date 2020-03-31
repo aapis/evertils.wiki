@@ -46,3 +46,5 @@ notes:
             - month-%MONTH%
             - week-%WEEK%
 ```
+
+See what [variables](https://github.com/aapis/evertils/wiki/YML-Variables) are available.
