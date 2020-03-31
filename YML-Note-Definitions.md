@@ -24,27 +24,17 @@ tags:
 
 ## Creating several notes all at once
 
-When the action is `create_multiple`, note definitions are taken from the `notes` array.
+When the action is `create_multiple`, note definitions are taken from the `notes` array.  Notes must already be defined and saved in the `~/.evertils/templates/type` directory.
 
 ```
 action: create_multiple
 notes:
     -
-        notebook: Daily
-        title: Daily Log [%MONTH_NAME% %DAY% - %DOW_NAME%]
-        action: create
-        tags:
-            - day-%DOY%
-            - month-%MONTH%
-            - week-%WEEK%
+        label: Daily
+        path: '%EVERTILS_CONF_PATH%/daily.yml'
     -
-        notebook: Standup
-        title: Standup For [%MONTH_NAME% %DAY% - %DOW_NAME%]
-        action: duplicate_previous
-        tags:
-            - day-%DOY%
-            - month-%MONTH%
-            - week-%WEEK%
+        label: Standup
+        path: '%EVERTILS_CONF_PATH%/standup.yml'
 ```
 
 See what [variables](https://github.com/aapis/evertils/wiki/YML-Variables) are available.
