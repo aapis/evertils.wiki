@@ -37,4 +37,14 @@ notes:
         path: '%EVERTILS_CONF_PATH%/standup.yml'
 ```
 
+## Aliases for common search terms
+
+Use-case would be "I want to find all the times I flagged something as a note to myself today"
+
+```
+notebook: Daily
+term: note to self
+action: search
+```
+
 See what [variables](https://github.com/aapis/evertils/wiki/YML-Variables) are available.
